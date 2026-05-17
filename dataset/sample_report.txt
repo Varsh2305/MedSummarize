@@ -1,0 +1,5 @@
+The patient has been diagnosed with Type 2 Diabetes Mellitus. 
+HbA1c levels are elevated at 8.4%. 
+Recommended treatment includes Metformin 500mg twice daily and lifestyle modifications. 
+Regular monitoring of blood glucose is advised. 
+Further tests are required to rule out complications such as neuropathy and retinopathy.

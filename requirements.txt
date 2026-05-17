@@ -1,0 +1,10 @@
+streamlit
+transformers
+torch
+pandas
+plotly
+gTTS
+PyPDF2
+pillow
+pytesseract
+openpyxl
